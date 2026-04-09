@@ -1,0 +1,177 @@
+# --- OS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Editors & IDEs ---
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# --- Logs & temp ---
+*.log
+*.log.*
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.pid
+*.seed
+*.pid.lock
+
+# --- Archives & packages (often generated) ---
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.tgz
+*.bz2
+*.xz
+
+# --- Compiled / binary ---
+*.a
+*.lib
+*.dll
+*.dylib
+*.so
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.wasm
+*.ilk
+*.pdb
+*.exp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+.env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Node / JS ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+.npm
+.eslintcache
+*.tsbuildinfo
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.turbo/
+
+# --- Java / JVM ---
+target/
+*.war
+*.ear
+.gradle/
+
+# --- C / C++ ---
+*.su
+*.elf
+*.hex
+*.map
+
+# --- Rust ---
+target/
+
+# --- Go ---
+vendor/
+
+# --- R ---
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- MATLAB / Octave ---
+*.asv
+*.mat
+slprj/
+
+# --- Jupyter ---
+*.ipynb_checkpoints
+
+# --- Environment & secrets (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# --- Databases & dumps ---
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# --- Media / large binaries (optional; uncomment if you never want these tracked) ---
+# *.mp4
+# *.mov
+# *.avi
+# *.mkv
+# *.wav
+# *.mp3
+# *.flac
+# *.psd
+# *.ai
+
+# --- Docs / office temp ---
+~$*
+*.tmp.docx
+
+# --- Misc tooling ---
+.coverage.*
+coverage/
+*.cover
+.hypothesis/
+.tox/
+.nox/
+*.prof
